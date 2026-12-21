@@ -1,0 +1,43 @@
+@font-face {
+  font-family: 'Graphik Arabic';
+  src: url('/fonts/GraphikArabic-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  ascent-override: 100%;
+  descent-override: 55%;
+  line-gap-override: 15%;
+}
+
+@font-face {
+  font-family: 'Graphik Arabic';
+  src: url('/fonts/GraphikArabic-Medium.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  ascent-override: 100%;
+  descent-override: 55%;
+  line-gap-override: 15%;
+}
+
+@font-face {
+  font-family: 'Graphik Arabic';
+  src: url('/fonts/GraphikArabic-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  ascent-override: 100%;
+  descent-override: 55%;
+  line-gap-override: 15%;
+}
+
+@font-face {
+  font-family: 'Graphik Arabic';
+  src: url('/fonts/GraphikArabic-Black.woff') format('woff');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+  ascent-override: 100%;
+  descent-override: 55%;
+  line-gap-override: 15%;
+}

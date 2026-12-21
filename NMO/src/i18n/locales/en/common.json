@@ -1,0 +1,153 @@
+{
+  "appName": "نمو",
+  "landingTitle": "من الفكرة الى التنفيذ",
+  "landingSubtitle": "",
+  "landingCta": "إبدا الان",
+  "hero": {
+    "lead": "WE",
+    "designWord": "DESIGN,",
+    "codeWord": "CODE",
+    "andWord": "&",
+    "brandWord": "BUILD",
+    "rest": "BOLD IDEAS.",
+    "tagline": "A platform that builds your digital presence. We design, code, and launch solutions that fit your business.",
+    "badgeDesign": "Design",
+    "badgeCode": "Dev",
+    "badgeBrand": "NMO",
+    "ctaPrimary": "إبدا الان",
+    "ctaSecondary": "تواصل معنا"
+  },
+  "whyChoose": {
+    "title": "Why choose <accent>NMO</accent>?",
+    "subtitle": "Everything you need to launch your digital presence and take bookings — simply and clearly.",
+    "launch": "Fast launch\nwithout the hassle",
+    "site": "Your public site\nready for customers",
+    "identity": "Your brand\non every page",
+    "bookings": "Bookings\nin one place\nwithout\nthe chaos!",
+    "bookingsCta": "Start now",
+    "team": "Your team\nin\ncontrol",
+    "reach": "Customers find you\nwherever they are",
+    "cities": {
+      "riyadh": "Riyadh",
+      "jeddah": "Jeddah",
+      "dammam": "Dammam",
+      "makkah": "Makkah",
+      "khobar": "Khobar",
+      "abha": "Abha",
+      "tabuk": "Tabuk",
+      "qassim": "Qassim"
+    }
+  },
+  "ourWork": {
+    "title": "Projects we've <accent>delivered</accent>",
+    "subtitle": "A few of the real products we've designed and launched for our clients.",
+    "visit": "Visit site",
+    "jsr": {
+      "name": "Jsr",
+      "desc": "A booking and operations platform for Saudi businesses — bookings, customers and daily work in one place."
+    },
+    "sayeer": {
+      "name": "Sayeer",
+      "desc": "A digital car broker that gathers offers from every dealership in one place so buyers can compare prices."
+    }
+  },
+  "nav.menu": "Menu",
+  "nav.close": "Close menu",
+  "nav.closeLabel": "Close",
+  "nav.home": "Home",
+  "nav.about": "About",
+  "nav.features": "Features",
+  "nav.faq": "FAQ",
+  "nav.privacy": "Privacy policy",
+  "nav.blog": "Blog",
+  "nav.team": "Team",
+  "nav.ourWork": "Our work",
+  "nav.comingSoon": "Coming soon",
+  "nav.comingSoonSection": "Coming soon",
+  "nav.promoTitle": "Booking that fits your business",
+  "nav.promoSubtitle": "Launch your public site, manage staff, and accept reservations — without heavy setup.",
+  "nav.ctaFree": "Contact us",
+  "login": "Log in",
+  "register": "Register",
+  "email": "Email",
+  "password": "Password",
+  "fullName": "Full name",
+  "submit": "Submit",
+  "logout": "Log out",
+  "homeTitle": "Dashboard",
+  "adminTitle": "Platform admin",
+  "publicTitle": "Book with us",
+  "notFound": "Page not found",
+  "backHome": "Back to home",
+  "languageEn": "English",
+  "languageAr": "العربية",
+  "services": {
+    "eyebrow": "Services",
+    "title": "Everything you need,<br/>in <accent>one place</accent>",
+    "subtitle": "Tools that run your day-to-day, so you can focus on customers.",
+    "cta": "Explore",
+    "items": {
+      "bookings": {
+        "name": "Bookings",
+        "desc": "Take reservations online, avoid double-booking, and see the whole day at a glance."
+      },
+      "site": {
+        "name": "Public site",
+        "desc": "A ready page for your business with your services, hours, and a booking button."
+      },
+      "team": {
+        "name": "Team",
+        "desc": "Add staff, set their schedules and permissions, and keep everyone in sync."
+      },
+      "brand": {
+        "name": "Identity",
+        "desc": "Your logo and colors on every page and message your customers see."
+      }
+    }
+  },
+  "faq": {
+    "title": "Frequently asked <accent>questions</accent>",
+    "subtitle": "Everything you need to know before you start, in one place.",
+    "groups": {
+      "about": {
+        "name": "About NMO",
+        "q": [
+          [
+            "What is NMO?",
+            "NMO is a platform that gives your business a public site and a booking dashboard, without heavy setup."
+          ],
+          [
+            "Who is it for?",
+            "Any service business that takes appointments or reservations."
+          ]
+        ]
+      },
+      "pricing": {
+        "name": "Pricing and contracts",
+        "q": [
+          [
+            "How much does it cost?",
+            "Contact us and we'll recommend a plan based on your team size and needs."
+          ],
+          [
+            "Is there a long-term contract?",
+            "No. You can change or cancel your plan whenever you need."
+          ]
+        ]
+      },
+      "setup": {
+        "name": "Getting started",
+        "q": [
+          [
+            "How long does setup take?",
+            "Most businesses are live within a day."
+          ],
+          [
+            "Can I move my existing bookings?",
+            "Yes. Our team can help you import them."
+          ]
+        ]
+      }
+    }
+  }
+}
