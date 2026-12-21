@@ -16,6 +16,7 @@ import { LoginPage } from '@/pages/LoginPage'
 import { NotFoundPage } from '@/pages/NotFoundPage'
 import { PublicHomePage } from '@/pages/PublicHomePage'
 import { RegisterPage } from '@/pages/RegisterPage'
+import { ServicePage } from '@/pages/ServicePage'
 
 /**
  * Route order matters: `/` (index) is the marketing landing — always first.
@@ -27,7 +28,10 @@ export const routes: RouteObject[] = [
     children: [
       {
         element: <MarketingLayout />,
-        children: [{ index: true, element: <LandingPage /> }],
+        children: [
+          { index: true, element: <LandingPage /> },
+          { path: '/services/:service', element: <ServicePage /> },
+        ],
       },
       {
         element: <PublicOnlyRoute />,

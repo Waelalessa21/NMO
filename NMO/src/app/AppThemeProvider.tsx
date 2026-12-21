@@ -1,7 +1,7 @@
 import { CacheProvider } from '@emotion/react'
 import { alpha, CssBaseline, ThemeProvider, createTheme } from '@mui/material'
 import type { Theme } from '@mui/material/styles'
-import { useMemo } from 'react'
+import { useEffect, useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { cacheLtr, cacheRtl } from '@/app/emotionCache'
 import { brand } from '@/theme/brand'
@@ -14,6 +14,11 @@ type AppThemeProviderProps = {
 export function AppThemeProvider({ children }: AppThemeProviderProps) {
   const { i18n } = useTranslation()
   const isRtl = i18n.language.startsWith('ar')
+
+  useEffect(() => {
+    document.documentElement.lang = isRtl ? 'ar' : 'en'
+    document.documentElement.dir = isRtl ? 'rtl' : 'ltr'
+  }, [isRtl])
 
   const theme = useMemo(
     () =>

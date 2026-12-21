@@ -25,7 +25,7 @@
     "identity": "هوية نشاطك\nفي كل صفحة",
     "bookings": "حجوزاتك\nبلا فوضى\nومن لوحة\nواحدة!",
     "bookingsCta": "إبدا الان",
-    "team": "فريقك\nتحت\nالسيطرة",
+    "team": "نزيد مبيعاتك",
     "reach": "عملاؤك يوصلون\nوين ما كنت",
     "cities": {
       "riyadh": "الرياض",
@@ -149,5 +149,20 @@
         ]
       }
     }
+  },
+  "footer": {
+    "ctaTitle": "ابدأ مع نمو وخلّ حضورك ينمو",
+    "trustTitle": "نمو لنشاطك",
+    "trustBody": "موقع عام، حجوزات، وفريق في مكان واحد — ببساطة ووضوح.",
+    "highlightSite": "موقع عام",
+    "highlightBookings": "حجوزات",
+    "highlightTeam": "فريق",
+    "solutions": "الحلول",
+    "platform": "نمو",
+    "support": "الدعم",
+    "legal": "قانوني",
+    "switchToEn": "English (EN)",
+    "switchToAr": "العربية",
+    "copyright": "© {{year}} نمو. جميع الحقوق محفوظة."
   }
 }

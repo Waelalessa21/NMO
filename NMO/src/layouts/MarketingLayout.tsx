@@ -1,5 +1,6 @@
 import { Box } from '@mui/material'
 import { Outlet } from 'react-router-dom'
+import { MarketingFooter } from '@/components/marketing/MarketingFooter'
 
 /** Public marketing shell — landing and future legal pages */
 export function MarketingLayout() {
@@ -18,6 +19,7 @@ export function MarketingLayout() {
       <Box component="main" sx={{ flex: 1, width: '100%' }}>
         <Outlet />
       </Box>
+      <MarketingFooter />
     </Box>
   )
 }

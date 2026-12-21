@@ -415,7 +415,7 @@ export function MarketingHero() {
         </Button>
         <Button
           component="a"
-          href="#contact"
+          href="/#contact"
           sx={{
             borderRadius: 999,
             bgcolor: '#ffffff',

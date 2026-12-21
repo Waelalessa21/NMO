@@ -25,7 +25,7 @@
     "identity": "Your brand\non every page",
     "bookings": "Bookings\nin one place\nwithout\nthe chaos!",
     "bookingsCta": "Start now",
-    "team": "Your team\nin\ncontrol",
+    "team": "We grow your sales",
     "reach": "Customers find you\nwherever they are",
     "cities": {
       "riyadh": "Riyadh",
@@ -149,5 +149,20 @@
         ]
       }
     }
+  },
+  "footer": {
+    "ctaTitle": "Start with NMO and grow your presence",
+    "trustTitle": "NMO for your business",
+    "trustBody": "A public site, bookings, and your team in one place — simply and clearly.",
+    "highlightSite": "Public site",
+    "highlightBookings": "Bookings",
+    "highlightTeam": "Team",
+    "solutions": "Solutions",
+    "platform": "NMO",
+    "support": "Support",
+    "legal": "Legal",
+    "switchToEn": "English (EN)",
+    "switchToAr": "العربية",
+    "copyright": "© {{year}} NMO. All rights reserved."
   }
 }

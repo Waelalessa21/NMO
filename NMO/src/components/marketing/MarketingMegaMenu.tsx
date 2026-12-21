@@ -15,9 +15,9 @@ export type MenuLink = {
 
 export const PRIMARY_LINKS: MenuLink[] = [
   { key: 'nav.home', to: '/' },
-  { key: 'nav.about', to: '#about' },
-  { key: 'nav.features', to: '#features' },
-  { key: 'nav.faq', to: '#faq' },
+  { key: 'nav.about', to: '/#about' },
+  { key: 'nav.features', to: '/#features' },
+  { key: 'nav.faq', to: '/#faq' },
   { key: 'nav.privacy', to: '/privacy' },
 ]
 

@@ -14,6 +14,13 @@ const cardBase = {
   position: 'relative',
 } as const
 
+const cardTitle = {
+  m: 0,
+  fontWeight: 400,
+  lineHeight: 1.35,
+  whiteSpace: 'pre-line',
+} as const
+
 export function MarketingWhyChoose() {
   const { t } = useTranslation('common', { keyPrefix: 'whyChoose' })
   const { sectionRef, inView } = useSectionReveal()
@@ -77,18 +84,15 @@ export function MarketingWhyChoose() {
             p: 2,
             minHeight: { xs: 132, md: 0 },
             display: 'flex',
-            alignItems: 'center',
+            alignItems: 'flex-start',
           }}
         >
           <Typography
             component="h3"
             sx={{
-              m: 0,
-              fontWeight: 800,
+              ...cardTitle,
               fontSize: { xs: '1.05rem', md: '1.12rem' },
-              lineHeight: 1.35,
               color: '#E06A22',
-              whiteSpace: 'pre-line',
             }}
           >
             {t('launch')}
@@ -102,20 +106,18 @@ export function MarketingWhyChoose() {
             bgcolor: '#F4F7FB',
             p: { xs: 2, md: 2.25 },
             display: 'flex',
-            alignItems: 'center',
+            alignItems: 'flex-start',
             minHeight: { xs: 140, md: 0 },
           }}
         >
           <Typography
             component="h3"
             sx={{
-              m: 0,
-              fontWeight: 800,
+              ...cardTitle,
               fontSize: { xs: '1.55rem', md: '1.7rem' },
               lineHeight: 1.25,
               letterSpacing: '-0.03em',
               color: brand.blue,
-              whiteSpace: 'pre-line',
             }}
           >
             {t('site')}
@@ -131,26 +133,18 @@ export function MarketingWhyChoose() {
             py: 1.75,
             minHeight: { xs: 120, md: 0 },
             display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            gap: 1.5,
+            alignItems: 'flex-start',
           }}
         >
           <Typography
             component="h3"
             sx={{
-              m: 0,
-              fontWeight: 800,
+              ...cardTitle,
               fontSize: { xs: '1.05rem', md: '1.12rem' },
-              lineHeight: 1.35,
               color: '#4C9BE0',
-              whiteSpace: 'pre-line',
             }}
           >
             {t('identity')}
-          </Typography>
-          <Typography sx={{ m: 0, fontWeight: 800, fontSize: '0.8rem', lineHeight: 1, color: brand.navy, flexShrink: 0 }}>
-            نمو
           </Typography>
         </Box>
 
@@ -171,13 +165,11 @@ export function MarketingWhyChoose() {
           <Typography
             component="h3"
             sx={{
-              m: 0,
-              fontWeight: 800,
+              ...cardTitle,
               fontSize: { xs: '1.9rem', md: '2.05rem' },
               lineHeight: 1.18,
               letterSpacing: '-0.03em',
               color: '#1F8A4C',
-              whiteSpace: 'pre-line',
             }}
           >
             {t('bookings')}
@@ -211,20 +203,17 @@ export function MarketingWhyChoose() {
             py: 1.5,
             minHeight: { xs: 112, md: 0 },
             display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
+            alignItems: 'flex-start',
+            justifyContent: 'flex-start',
           }}
         >
           <Typography
             component="h3"
             sx={{
-              m: 0,
-              textAlign: 'center',
-              fontWeight: 800,
+              ...cardTitle,
               fontSize: { xs: '1.05rem', md: '1.08rem' },
               lineHeight: 1.3,
               color: brand.navy,
-              whiteSpace: 'pre-line',
             }}
           >
             {t('team')}
@@ -239,20 +228,18 @@ export function MarketingWhyChoose() {
             p: { xs: 2.25, md: 2.5 },
             minHeight: { xs: 140, md: 0 },
             display: 'flex',
-            alignItems: 'center',
+            alignItems: 'flex-start',
           }}
         >
           <Typography
             component="h3"
             sx={{
-              m: 0,
+              ...cardTitle,
               maxWidth: '10.5rem',
-              fontWeight: 800,
               fontSize: { xs: '1.55rem', md: '1.7rem' },
               lineHeight: 1.22,
               letterSpacing: '-0.03em',
               color: '#E36B1E',
-              whiteSpace: 'pre-line',
             }}
           >
             {t('reach')}
