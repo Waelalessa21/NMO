@@ -154,12 +154,18 @@ export function MarketingNavbar() {
                 boxShadow: menuAttached ? 'none' : shellShadow,
                 py: NAV_SHELL_PADDING_Y,
                 px: NAV_SHELL_PADDING_X,
+                // Rise only — children fade in order (avoids nested opacity)
+                ...pageEnterSx(ready, enterOrder.navShell, { y: 12, fade: false }),
                 transition: [
+                  pageEnterSx(ready, enterOrder.navShell, { y: 12, fade: false }).transition,
                   `border-radius ${NAV_MENU_EXIT_MS}ms ${NAV_MENU_EASE_IN}`,
                   `box-shadow ${NAV_MENU_EXIT_MS}ms ${NAV_MENU_EASE_IN}`,
                 ].join(', '),
-                // Rise only — children fade in order (avoids nested opacity)
-                ...pageEnterSx(ready, enterOrder.navShell, { y: 12, fade: false }),
+                '@media (prefers-reduced-motion: reduce)': {
+                  opacity: 1,
+                  transform: 'none',
+                  transition: 'none',
+                },
               }}
             >
               <Box
