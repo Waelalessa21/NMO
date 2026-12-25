@@ -23,7 +23,7 @@ export function PublicOnlyRoute() {
 
 export function RequireAuth() {
   const token = useAuthStore((s) => s.token)
-  if (!token) return <Navigate to="/login" replace />
+  if (!token) return <Navigate to="/" replace />
   return <Outlet />
 }
 

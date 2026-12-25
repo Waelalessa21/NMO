@@ -49,6 +49,18 @@
     "sayeer": {
       "name": "Sayeer",
       "desc": "A digital car broker that gathers offers from every dealership in one place so buyers can compare prices."
+    },
+    "hudhud": {
+      "name": "Hudhud",
+      "desc": "Saudi maps for navigation and discovering places, with route guidance and road alerts."
+    },
+    "nadhr": {
+      "name": "Nadhr",
+      "desc": "An endowment management platform, from financial reports to day-to-day operations."
+    },
+    "k9": {
+      "name": "K9 Unit",
+      "desc": "A booking platform for creators, from planning the shoot to delivery."
     }
   },
   "nav.menu": "Menu",
@@ -164,5 +176,154 @@
     "switchToEn": "English (EN)",
     "switchToAr": "العربية",
     "copyright": "© {{year}} NMO. All rights reserved."
+  },
+  "landing": {
+    "menu": "MENU",
+    "close": "CLOSE",
+    "tag": "We make products, from Riyadh to the world 🇸🇦",
+    "nav": [
+      {
+        "label": "Home",
+        "href": "#top"
+      },
+      {
+        "label": "Projects",
+        "href": "#projects"
+      },
+      {
+        "label": "Services",
+        "href": "#services"
+      },
+      {
+        "label": "FAQ",
+        "href": "#faq"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ],
+    "hero": {
+      "title": "NMO",
+      "stickers": [
+        "Apps",
+        "Websites",
+        "Landing pages",
+        "Interfaces"
+      ]
+    },
+    "notes": {
+      "now": "now",
+      "items": [
+        {
+          "title": "Jisr",
+          "text": "A booking and operations platform for businesses in Saudi Arabia, in one place."
+        },
+        {
+          "title": "Sayeer",
+          "text": "A digital broker that gathers car offers from every dealer in one place."
+        },
+        {
+          "title": "Your next project",
+          "text": "Got an idea? We turn it into a launch-ready digital product."
+        }
+      ]
+    },
+    "projects": {
+      "title": "Selected Projects",
+      "open": "Open Project"
+    },
+    "services": {
+      "title": "Services",
+      "note": "Every project has its own story, but our goal is always the same: make everything clear, intentional and well crafted.",
+      "items": [
+        {
+          "title": "App",
+          "text": "We design and build mobile apps with a smooth experience on iOS and Android."
+        },
+        {
+          "title": "Website",
+          "text": "A clear, fast site that expresses your project and earns your customers' trust."
+        },
+        {
+          "title": "Landing pages",
+          "text": "One focused page that turns visitors into customers."
+        },
+        {
+          "title": "Interface design",
+          "text": "Clean, good-looking interfaces that make your product easy to use."
+        }
+      ]
+    },
+    "process": {
+      "title": "How we work",
+      "rows": [
+        {
+          "title": "We understand your idea and audience",
+          "tag": "Planning",
+          "step": "Step 01"
+        },
+        {
+          "title": "We draw the interfaces and experience",
+          "tag": "Design",
+          "step": "Step 02"
+        },
+        {
+          "title": "We build the product and test it",
+          "tag": "Development",
+          "step": "Step 03"
+        },
+        {
+          "title": "We launch and stay with you after",
+          "tag": "Launch",
+          "step": "Step 04"
+        }
+      ]
+    },
+    "faq": {
+      "title": "Quick answers",
+      "items": [
+        {
+          "q": "How do we start working together?",
+          "a": "Tell us about your idea and project details, and we'll take it from there."
+        },
+        {
+          "q": "What services do you offer?",
+          "a": "We focus on apps, websites, landing pages and interface design."
+        },
+        {
+          "q": "How long do projects take?",
+          "a": "It depends on the scope, and we set a clear schedule before we start."
+        },
+        {
+          "q": "What's your process like?",
+          "a": "We understand the idea first, then design, build and test, launching step by step with you."
+        },
+        {
+          "q": "Do you support us after launch?",
+          "a": "Yes, we stay with you after launch to improve and grow the product."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Got something in mind?",
+      "cta": "Get in touch",
+      "links": [
+        {
+          "label": "Home",
+          "href": "#top"
+        },
+        {
+          "label": "Services",
+          "href": "#services"
+        },
+        {
+          "label": "Projects",
+          "href": "#projects"
+        }
+      ],
+      "tag": "We make products, from Riyadh to the world 🇸🇦",
+      "copy": "© 2026 NMO"
+    }
   }
 }

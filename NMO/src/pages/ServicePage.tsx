@@ -64,7 +64,7 @@ export function ServicePage() {
         <Box sx={{ mt: 3.5, display: 'flex', justifyContent: 'center', gap: 1.25, flexWrap: 'wrap' }}>
           <Button
             component={RouterLink}
-            to="/register"
+            to="/"
             sx={{
               borderRadius: 999,
               bgcolor: brand.blue,

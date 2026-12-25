@@ -1,2 +1,5 @@
 .DS_Store
 .env
+
+# Original WhatsApp project videos; the site uses the compressed copies.
+NMO/public/images/work/WhatsApp Video*.mp4

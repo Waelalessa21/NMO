@@ -293,7 +293,7 @@ export function MarketingNavbar() {
                 >
                   <Button
                     component={RouterLink}
-                    to="/register"
+                    to="/"
                     variant="contained"
                     color="primary"
                     onClick={closeMenu}

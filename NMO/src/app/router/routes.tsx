@@ -1,6 +1,5 @@
 import type { RouteObject } from 'react-router-dom'
 import {
-  PublicOnlyRoute,
   PublicShell,
   RequireAuth,
   RequireSystemAdmin,
@@ -12,10 +11,8 @@ import { MarketingLayout } from '@/layouts/MarketingLayout'
 import { AdminDashboardPage } from '@/pages/admin/AdminDashboardPage'
 import { HomeDashboardPage } from '@/pages/home/HomeDashboardPage'
 import { LandingPage } from '@/pages/LandingPage'
-import { LoginPage } from '@/pages/LoginPage'
 import { NotFoundPage } from '@/pages/NotFoundPage'
 import { PublicHomePage } from '@/pages/PublicHomePage'
-import { RegisterPage } from '@/pages/RegisterPage'
 import { ServicePage } from '@/pages/ServicePage'
 
 /**
@@ -31,13 +28,6 @@ export const routes: RouteObject[] = [
         children: [
           { index: true, element: <LandingPage /> },
           { path: '/services/:service', element: <ServicePage /> },
-        ],
-      },
-      {
-        element: <PublicOnlyRoute />,
-        children: [
-          { path: '/login', element: <LoginPage /> },
-          { path: '/register', element: <RegisterPage /> },
         ],
       },
       {
